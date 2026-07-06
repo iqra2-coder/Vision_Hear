@@ -1,0 +1,7 @@
+backend/models/*.h5
+backend/uploads/
+backend/heatmaps/
+backend/visionhear.db
+backend/__pycache__/
+*.pyc
+frontend_fixed/node_modules/
